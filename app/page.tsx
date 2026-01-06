@@ -1,65 +1,108 @@
-import Image from "next/image";
+import React from "react";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+    <main className="  min-h-screen bg-black text-white px-6 md:px-16 py-16 font-sans">
+      {/* HERO */}
+      <section className="flex flex-col items-center text-center max-w-5xl mx-auto mb-24">
+        <h1 className="text-4xl md:text-6xl font-semibold tracking-tight mb-6">
+          Edeghoghon Obozokhae
+        </h1>
+        <p className="text-xl md:text-2xl text-gray-300 mb-4">
+          Motion Designer — UI Motion & Micro‑interactions
+        </p>
+        <p className="max-w-2xl text-gray-400 leading-relaxed">
+          I design product‑focused motion that improves usability, reinforces
+          brand identity, and turns complex ideas into smooth, human‑centered
+          experiences.
+        </p>
+      </section>
+
+      {/* ABOUT */}
+      <section className="max-w-4xl mx-auto mb-24">
+        <h2 className="text-center text-2xl md:text-3xl font-medium mb-6">
+          About
+        </h2>
+        <p className="text-gray-400 leading-relaxed">
+          I work at the intersection of motion, interaction, and storytelling.
+          With a background in Computer Science, I collaborate comfortably with
+          designers and engineers to create scalable, implementation‑ready
+          motion videos.
+        </p>
+      </section>
+
+      {/* WORK */}
+      <section className="max-w-6xl mx-auto mb-24">
+        <h2 className="text-2xl md:text-3xl font-medium mb-12">
+          Selected Work
+        </h2>
+
+        <div className="grid md:grid-cols-2 gap-12">
+          {/* PROJECT 1 */}
+          <div className="group">
+            <video
+              controls
+              className="w-full max-h-96 rounded-2xl border border-white/10 mb-4 bg-black object-cover"
+              poster="/poster1.jpeg"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              <source src="/video1.mp4" type="video/mp4" />
+            </video>
+            <h3 className="text-xl font-medium mb-2">
+              Motion Designer Brand Introduction
+            </h3>
+            <p className="text-gray-400 text-sm leading-relaxed">
+              A personal brand animation introducing my motion design approach,
+              services, and tools. This piece focuses on clarity, pacing, and
+              visual hierarchy,using motion to communicate identity,
+              capabilities, and value in a concise, engaging way. Designed to
+              feel polished, intentional, and human, while reinforcing brand
+              presence through cohesive typography and transitions.
+            </p>
+          </div>
+
+          {/* PROJECT 2 */}
+          <div className="group">
+            <video
+              controls
+              className="w-full max-h-96 rounded-2xl border border-white/10 mb-4 bg-black object-cover"
+              poster="/poster2.jpeg"
             >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+              <source src="/video2.mp4" type="video/mp4" />
+            </video>
+            <h3 className="text-xl font-medium mb-2">
+              Fintech Brand Launch Motion Concept
+            </h3>
+            <p className="text-gray-400 text-sm leading-relaxed">
+              A launch-focused brand animation created for a fintech product,
+              using motion to build trust and anticipation. This piece
+              translates abstract financial concepts into clear, intuitive
+              visuals through smooth transitions, controlled easing, and
+              purposeful rhythm. The motion is designed to feel reliable,
+              modern, and emotionally engaging—supporting brand credibility
+              while remaining performance-conscious and scalable.
+            </p>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+      </section>
+
+      {/* FOOTER */}
+      <footer className="max-w-5xl mx-auto border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between text-gray-500 text-sm">
+        <span>© {new Date().getFullYear()} Edeghoghon Obozokhae</span>
+        <div className="flex gap-6 mt-4 md:mt-0">
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="mailto:edeghoghoghonjoy@gmail.com"
+            className="hover:text-white transition"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
+            Email
           </a>
           <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="https://www.linkedin.com/in/ede123/"
+            className="hover:text-white transition"
           >
-            Documentation
+            LinkedIn
           </a>
         </div>
-      </main>
-    </div>
+      </footer>
+    </main>
   );
 }
